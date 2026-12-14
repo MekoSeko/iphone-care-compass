@@ -1,9 +1,0 @@
-{
-  "name": "iPhone Care Compass",
-  "short_name": "Care Compass",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#081018",
-  "theme_color": "#081018",
-  "description": "A local-only iPhone observation and service-prep companion."
-}
